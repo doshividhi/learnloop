@@ -1,0 +1,26 @@
+# Secrets — never commit these
+.env
+.env.local
+*.local
+*.env
+service-account*.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+dist/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Firebase deploy cache
+.firebase/
