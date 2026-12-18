@@ -6,11 +6,12 @@ Most AI tutors give everyone the same generic answer. LearnLoop remembers what *
 
 ## 🎬 Demo
 
+
+https://github.com/user-attachments/assets/af5d203c-d181-4b50-bc5a-6171c5be0794
+
+
+
 <p align="center">
-  <a href="https://drive.google.com/file/d/1ex-Afcm6j7uPRfEoOGETylAZJ4hmkyoB/view?usp=sharing">
-    <img src="docs/demo-thumbnail.png" alt="Watch the LearnLoop demo video" width="820">
-  </a>
-  <br>
   <sub><a href="https://drive.google.com/file/d/1ex-Afcm6j7uPRfEoOGETylAZJ4hmkyoB/view?usp=sharing">Watch on Google Drive</a> · or <a href="docs/LearnLoop-Demo.mp4">download the MP4</a></sub>
 </p>
 
